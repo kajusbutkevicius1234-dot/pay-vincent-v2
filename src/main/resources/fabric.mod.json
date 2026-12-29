@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "paypop",
+  "version": "1.0.0",
+  "name": "PayPop",
+  "description": "Pay animations that scale with the amount.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.paypop.PayPop"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
